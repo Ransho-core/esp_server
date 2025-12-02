@@ -54,4 +54,4 @@ def get_state():
     return jsonify({"state": led_state})
 
 # ---------- RUN SERVER ----------
-app.run(host="192.168.137.1", port=5000, debug=True)
+app.run(host="0.0.0.0", port=5000, debug=True)
